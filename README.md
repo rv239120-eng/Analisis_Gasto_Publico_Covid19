@@ -8,8 +8,7 @@ Proyecto de análisis de datos orientado al estudio del gasto público relaciona
 
 ## 🌐 Visualización del proyecto
 
-**[VER PÁGINA WEB DEL PROYECTO](./Gasto%20p%C3%BAblico%20COVID_19.html)**
-
+[VER PÁGINA WEB DEL PROYECTO](https://github.com/rv239120-eng/Analisis_Gasto_Publico_Covid19/blob/main/GASTOS_COVID19/Gasto%20p%C3%BAblico%20COVID_19.html)
 ---
 
 ## 🎯 Objetivos del proyecto
